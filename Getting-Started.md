@@ -3,11 +3,11 @@ _See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-button
 
 To start, you'll need to implement three different interfaces in three separate classes:
 * [IButtonContainer](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonContainer.cs)
-The container holding all the rows of button, and the property that displays all the buttons.
+`The container holding all the rows of button, and the property that displays all the buttons.`
 * [IButtonRow](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonRow.cs)
-Each row of buttons. Also stores how the row is aligned, the background, and and height percentage.
+`Each row of buttons. Also stores how the row is aligned, the background, and and height percentage.`
 * [IButtonValue](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonValue.cs)
-The actual button. Stores size settings, the label string, the method invoked when clicked on, and button color data.
+`The actual button. Stores size settings, the label string, the method invoked when clicked on, and button color data.`
 
 Buttons are created from classes that implement the *IButtonContainer* interface. IButtonRow holds the list of buttons, and IButtonValue holds the individual button settings.
 
