@@ -15,3 +15,41 @@ public ColorRgba ColorGrayText { get; set; }
 * **ColorGrayText** is the color of the button's text when the button is disabled.
 
 #Backgrounds
+Each button row can have a background. The types of backgrounds available are:
+```
+Solid
+LinearGradient
+PathGradient
+Hatch
+Texture
+```
+While the actual classes for these background styles are:
+```
+SolidBackground
+LinearBackground
+HatchBackground
+PathBackground
+TextureBackground
+```
+
+Example usage:
+```
+//Add an empty row for adding "blank" space.
+var emptyRow = new EditorButtonRow();
+emptyRow.Background = new SolidBackground(ColorRgba.LightGrey);
+
+var linearBG = new LinearBackground(ColorRgba.White.WithAlpha(180), ColorRgba.Black.WithAlpha(140), 
+BgGradientMode.Vertical, new Point2(0, 10), new Point2(200, 100));
+
+var row1 = new EditorButtonRow(ButtonRowAlign.Center);
+row1.Background = linearBG;
+
+var row2 = new EditorButtonRow(ButtonRowAlign.Right);
+row2.Background = new HatchBackground(BgHatchStyle.Sphere, ColorRgba.Blue);
+
+//Set this somewhere.
+var ContentRef<Pixmap> bgImage; 
+
+var row3 = new EditorButtonRow(ButtonRowAlign.Left);
+row3.Background = new TextureBackground(bgImage, BgWrapMode.Tile);
+```
