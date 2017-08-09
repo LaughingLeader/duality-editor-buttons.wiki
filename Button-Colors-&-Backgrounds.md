@@ -1,4 +1,4 @@
-## Button Colors
+### Button Colors
 
 Each a Colors property, which holds six colors:
 ```
@@ -14,7 +14,7 @@ public ColorRgba ColorGrayText { get; set; }
 * **ColorText** is the color of the button's text.
 * **ColorGrayText** is the color of the button's text when the button is disabled.
 
-## Backgrounds
+### Backgrounds
 Each button row can have a background. The types of backgrounds available are:
 ```
 Solid
@@ -32,7 +32,7 @@ PathBackground
 TextureBackground
 ```
 
-## Example usage:
+#### Example usage:
 ```
 //Add an empty row for adding "blank" space.
 var emptyRow = new EditorButtonRow();
