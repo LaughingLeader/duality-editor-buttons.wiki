@@ -115,7 +115,7 @@ public class EditorButton : IButtonValue
 ```
 
 
-Then, in a _Component_, add a **EditorButtonContainer** property and implement the rows and buttons.
+Then, in a _Component_, add an **EditorButtonContainer** property and implement the rows and buttons.
 
 **ButtonComponent.cs**
 ```
