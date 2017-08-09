@@ -117,7 +117,7 @@ public class EditorButton : IButtonValue
 
 Then, in a _Component_, add a **EditorButtonContainer** property and implement the rows and buttons.
 
-**ButtonComponent.cs*
+**ButtonComponent.cs**
 ```
 [EditorHintCategory("Buttons")]
 public class ButtonComponent : Component, ICmpInitializable
