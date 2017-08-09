@@ -1,6 +1,6 @@
 ### Button Colors
 
-Each a Colors property, which holds six colors:
+Buttons have a _Colors_ property, which holds six colors:
 ```
 public ColorRgba ColorInner { get; set; }
 public ColorRgba ColorBorder { get; set; }
@@ -15,7 +15,7 @@ public ColorRgba ColorGrayText { get; set; }
 * **ColorGrayText** is the color of the button's text when the button is disabled.
 
 ### Backgrounds
-Each button row can have a background. The types of backgrounds available are:
+Button rows can have a background. The types of backgrounds available are:
 ```
 Solid
 LinearGradient
