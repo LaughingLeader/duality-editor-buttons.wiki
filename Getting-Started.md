@@ -114,8 +114,10 @@ public class EditorButton : IButtonValue
 }
 ```
 
-Then, in a Component, add a EditorButtonContainer property and implement the rows and buttons.
-*ButtonComponent.cs*
+
+Then, in a _Component_, add a **EditorButtonContainer** property and implement the rows and buttons.
+
+**ButtonComponent.cs*
 ```
 [EditorHintCategory("Buttons")]
 public class ButtonComponent : Component, ICmpInitializable
@@ -133,8 +135,6 @@ public class ButtonComponent : Component, ICmpInitializable
 	{
 		if (context == InitContext.Activate)
 		{
-			if (testList == null) testList = new List<int>();
-
 			if (singleRowButtonContainer == null)
 			{
 				singleRowButtonContainer = new EditorButtonContainer("My Buttons", ButtonRowAlign.Center);
