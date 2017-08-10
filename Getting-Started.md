@@ -1,4 +1,4 @@
-_See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for an example of how to use this plugin._
+_See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for a practical example of how to use this plugin._
 
 ## Interfaces
 To start, you'll need to implement three different interfaces in three separate classes:
