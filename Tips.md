@@ -27,3 +27,12 @@ Align | The alignment of the buttons (Left, Center, Right).
 Background | The background of the row. See: [Backgrounds](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Button-Colors-&-Backgrounds#backgrounds)
 ButtonSpacing | The spacing between buttons.
 HeightPercentage | The height percentage of the row, relative to the height of the rendered area. Values are from 0-1.
+
+## Button Customization
+Property | Description
+------------ | -------------
+WidthPercentage | How wide the button is. Values from 0-1.
+HeightPercentage | How tall the button is. Values from 0-1.
+ButtonLabel | The text displayed on the button.
+OnClick | The method invoked when the button is clicked.
+Colors | The colors of the button. See: [Button Colors](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Button-Colors-&-Backgrounds#colors)
