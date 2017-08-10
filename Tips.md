@@ -1,4 +1,4 @@
-### Tips
+## Button Actions
 * The methods buttons call are a simple `Action` property (specifically myButton.OnClick). So your methods in turn should be a void function, like so:
 ```
 public void MyButtonClick
@@ -6,7 +6,8 @@ public void MyButtonClick
    Log.Editor.Write("myButton was clicked!");
 }
 ```
-* Getting a button container to redraw is done by simply setting myButtonContainer.Dirty to true. Example:
+## Dirty
+Getting a button container to redraw is done by simply setting myButtonContainer.Dirty to true. Example:
 ```
 private EditorButtonContainer myButtonContainer;
 private EditorButtonRow myRow;
