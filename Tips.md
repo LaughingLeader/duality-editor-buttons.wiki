@@ -5,6 +5,8 @@ public void MyButtonClick
 {
    Log.Editor.Write("myButton was clicked!");
 }
+
+myButton.OnClick = MyButtonClick;
 ```
 ## Dirty
 Getting a button container to redraw is done by simply setting myButtonContainer.Dirty to true. Example:
