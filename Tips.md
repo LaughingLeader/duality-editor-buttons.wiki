@@ -13,7 +13,7 @@ public void MyButtonClick
 * **HeaderSettings** affect the header, which is the area above the buttons. See: [Header Settings](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Header-Settings)
 * **Indent** is the amount of spacing between the side of the Object Inspector and the rows of buttons.
 * **Collapsible** enables you to collapse and hide your buttons. Example:
-![Collapsing Button Containers](http://i.imgur.com/ks47fVA.gif)
+* ![Collapsing Button Containers](http://i.imgur.com/ks47fVA.gif)
 
 ## Row Customization
 Property | Description
