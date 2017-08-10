@@ -1,5 +1,6 @@
 _See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for an example of how to use this plugin._
 
+## Interfaces
 To start, you'll need to implement three different interfaces in three separate classes:
 * [IButtonContainer](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonContainer.cs)
 > The container holding all the button rows, header settings, and a few other customization options.
@@ -20,7 +21,7 @@ So to begin, simply implement each interface:
 
 Then, in a _Component_, add an **EditorButtonContainer** property and implement the rows and buttons.
 
-**ButtonComponent.cs**
+## ButtonComponent.cs
 ```
 [EditorHintCategory("Buttons")]
 public class ButtonComponent : Component, ICmpInitializable
@@ -57,6 +58,6 @@ public class ButtonComponent : Component, ICmpInitializable
 
 Now add the ButtonComponent to a GameObject inside the Duality Editor, and your button should be visible!
 
-See also:
+### See also:
 * [Button Colors & Backgrounds](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Button-Colors-&-Backgrounds)
 * [Tips](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Tips)
