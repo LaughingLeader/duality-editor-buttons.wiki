@@ -9,7 +9,7 @@ public void MyButtonClick
 myButton.OnClick = MyButtonClick;
 ```
 ## Dirty
-Getting a button container to redraw is done by simply setting myButtonContainer.Dirty to true. Example:
+Getting a button container to redraw (without switching to a different GameObject) is done by simply setting myButtonContainer.Dirty to true. Example:
 ```
 private EditorButtonContainer myButtonContainer;
 private EditorButtonRow myRow;
