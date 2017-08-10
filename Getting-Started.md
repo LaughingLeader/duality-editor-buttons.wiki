@@ -1,7 +1,7 @@
 _See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for a practical example of how to use this plugin._
 
 ## Interfaces
-To start, you'll need to implement three different interfaces in three separate classes:
+You'll need to implement three different interfaces in three separate classes:
 * [IButtonContainer](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonContainer.cs)
 > The container holding all the button rows, header settings, and a few other customization options.
 * [IButtonRow](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonRow.cs)
