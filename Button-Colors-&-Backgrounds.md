@@ -1,4 +1,4 @@
-### Button Colors
+### Colors
 
 Buttons have a _Colors_ property, which holds six colors:
 ```
