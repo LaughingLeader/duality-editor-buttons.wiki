@@ -137,5 +137,6 @@ public class ButtonComponent : Component, ICmpInitializable
 
 Now add the ButtonComponent to a GameObject inside the Duality Editor, and your button should be visible!
 
-See also: 
-* [Notes]()
+See also:
+* [Button Colors & Backgrounds](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Button-Colors-&-Backgrounds)
+* [Tips](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Tips)
