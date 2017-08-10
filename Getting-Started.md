@@ -1,5 +1,5 @@
 # Getting Started
-_See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for an example of how to use this plugin. The code provided here won't have the proper namespaces and using directives._
+_See the [Sample plugin](https://github.com/LaughingLeader/duality-editor-buttons/tree/master/Sample/CorePlugin) for an example of how to use this plugin._
 
 To start, you'll need to implement three different interfaces in three separate classes:
 * [IButtonContainer](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Editor/IButtonContainer.cs)
