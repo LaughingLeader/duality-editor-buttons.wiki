@@ -13,90 +13,11 @@ Buttons are created from classes that implement the *IButtonContainer* interface
 
 So to begin, simply implement each interface:
 
-**EditorButtonContainer.cs**
-```
-public class EditorButtonContainer : IButtonContainer
-{
-	public ButtonRowAlign DefaultAlign { get; set; }
-	public bool ShowPropertyName { get; set; } = false;
-	public bool Collapsible { get; set; } = true;
-	public string HeaderName { get; set; }
-	public List<IButtonRow> Rows { get; set; }
-	public int ButtonSpacingX { get; set; }
+**[EditorButtonContainer.cs](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Sample/CorePlugin/Buttons/EditorButtonContainer.cs)**
 
-	public bool Dirty { get; set; }
+**[EditorButtonRow.cs](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Sample/CorePlugin/Buttons/EditorButtonRow.cs)**
 
-	public EditorButtonContainer(string Name = "", ButtonRowAlign Align = ButtonRowAlign.Left, int SpacingX = 1)
-	{
-		DefaultAlign = Align;
-		HeaderName = Name;
-		Rows = new List<IButtonRow>();
-
-		IButtonRow row0 = new EditorButtonRow(DefaultAlign);
-		Rows.Add(row0);
-		ButtonSpacingX = SpacingX;
-	}
-}
-```
-
-**EditorButtonRow.cs**
-```
-public class EditorButtonRow : IButtonRow
-{
-	public float HeightPercentage { get; set; } = 1;
-	public IButtonBackground Background { get; set; }
-	public ButtonRowAlign Align { get; set; }
-	public List<IButtonValue> Buttons { get; set; }
-
-	public void Add(IButtonValue button)
-	{
-		Buttons.Add(button);
-	}
-
-	public EditorButtonRow(ButtonRowAlign align = ButtonRowAlign.Left)
-	{
-		Align = align;
-		Buttons = new List<IButtonValue>();
-	}
-}
-```
-
-**EditorButton.cs**
-```
-public class EditorButton : IButtonValue
-{
-	private string label;
-	private ButtonColors colors = null;
-
-	public float WidthPercentage { get; set; }
-	public float HeightPercentage { get; set; }
-	public string ButtonLabel { get { return label; } }
-
-	public Action OnClick { get; set; }
-
-	public ButtonColors Colors { get => colors; set => colors = value; }
-
-	public List<GameObject> AdditionalUpdates { get; set; }
-
-	public EditorButton(string Label, Action OnButtonHit, float WidthPerc, params GameObject[] GameObjectsToRefresh)
-	{
-		OnClick = OnButtonHit;
-		WidthPercentage = WidthPerc;
-		HeightPercentage = 1;
-		label = Label;
-
-		if (GameObjectsToRefresh != null)
-		{
-			AdditionalUpdates = GameObjectsToRefresh.ToList();
-		}
-		else
-		{
-			AdditionalUpdates = new List<GameObject>();
-		}
-	}
-}
-```
-
+**[EditorButton.cs](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Sample/CorePlugin/Buttons/EditorButton.cs)**
 
 Then, in a _Component_, add an **EditorButtonContainer** property and implement the rows and buttons.
 
