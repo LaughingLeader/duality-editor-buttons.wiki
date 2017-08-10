@@ -107,7 +107,7 @@ public class ButtonComponent : Component, ICmpInitializable
 {
 	[DontSerialize] private EditorButtonContainer singleRowButtonContainer;
 
-	public EditorButtonContainer singleRowButtonContainer => singleRowButtonContainer;
+	public EditorButtonContainer SingleRowButtonContainer { get => singleRowButtonContainer; set => singleRowButtonContainer = value; }
 
 	public void ButtonHit()
 	{
