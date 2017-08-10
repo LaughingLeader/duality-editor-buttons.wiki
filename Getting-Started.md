@@ -94,23 +94,6 @@ public class EditorButton : IButtonValue
 			AdditionalUpdates = new List<GameObject>();
 		}
 	}
-
-	public EditorButton(string Label, Action OnButtonHit, float WidthPerc, float HeightPerc, params GameObject[] GameObjectsToRefresh)
-	{
-		OnClick = OnButtonHit;
-		WidthPercentage = WidthPerc;
-		HeightPercentage = HeightPerc;
-		label = Label;
-
-		if (GameObjectsToRefresh != null)
-		{
-			AdditionalUpdates = GameObjectsToRefresh.ToList();
-		}
-		else
-		{
-			AdditionalUpdates = new List<GameObject>();
-		}
-	}
 }
 ```
 
