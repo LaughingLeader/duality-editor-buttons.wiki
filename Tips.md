@@ -8,32 +8,21 @@ public void MyButtonClick
 ```
 `myButton.OnClick = MyButtonClick;`
 
-## Dirty
-Getting a button container to redraw (without switching to a different GameObject) is done by simply setting myButtonContainer.Dirty to true. Example:
-```
-private EditorButtonContainer myButtonContainer;
-private EditorButtonRow myRow;
 
-public ContentRef<Pixmap> BackgroundImage
-{
-	get => bgImage;
-	set
-	{
-		if (bgImage != value)
-		{
-			bgImage = value;
+## Container Customization
+* **HeaderSettings** affect the header, which is the area above the buttons. See: [Header Settings](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Header-Settings)
+* **Indent** is the amount of spacing between the side of the Object Inspector and the rows of buttons.
+### Collapsible
+The Collapsible property enables you to collapse and hide your buttons.
 
-			if (bgImage != null)
-			{
-				myRow.Background = new TextureBackground(bgImage, BgWrapMode.Tile);
-			}
-			else
-			{
-				myRow.Background = null;
-			}
+`public bool Collapsible { get; set; }`
 
-			myButtonContainer.Dirty = true;
-		}
-	}
-}
-```
+![Collapsing Button Containers](http://i.imgur.com/ks47fVA.gif)
+
+## Row Customization
+Property | Description
+------------ | -------------
+Align | The alignment of the buttons (Left, Center, Right).
+Background | The background of the row. See: [Backgrounds](https://github.com/LaughingLeader/duality-editor-buttons/wiki/Button-Colors-&-Backgrounds#backgrounds)
+ButtonSpacing | The spacing between buttons.
+HeightPercentage | The height percentage of the row, relative to the height of the rendered area. Values are from 0-1.
