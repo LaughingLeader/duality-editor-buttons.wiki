@@ -14,6 +14,8 @@ public ColorRgba ColorGrayText { get; set; }
 * **ColorText** is the color of the button's text.
 * **ColorGrayText** is the color of the button's text when the button is disabled.
 
+A collection of common colors (in ColorRgba form) exists in [CommonColors.cs](https://github.com/LaughingLeader/duality-editor-buttons/blob/master/Core/Misc/CommonColors.cs).
+
 ### Backgrounds
 Button rows can have a background. The types of backgrounds available are:
 ```
